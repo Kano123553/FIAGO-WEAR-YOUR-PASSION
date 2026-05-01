@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>FIAGO</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FIAGO — Wear Your Passion</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:ital,wght@0,300;0,400;0,600;1,300&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ============================================
+     REUSABLE SNAIL SVG SYMBOL
+     ============================================ -->
+<svg style="display:none">
+  <defs>
+    <g id="snail-icon">
+      <ellipse cx="46" cy="50" rx="23" ry="17" fill="#c8352a" opacity="0.85"/>
+      <circle cx="52" cy="44" r="14" fill="#c8352a"/>
+      <circle cx="52" cy="44" r="10" fill="#0a0a0a" opacity="0.65"/>
+      <circle cx="52" cy="44" r="6.5" fill="#c8352a" opacity="0.85"/>
+      <circle cx="52" cy="44" r="3" fill="#1a1a1a" opacity="0.6"/>
+      <circle cx="52" cy="44" r="1.5" fill="#f5f0e8" opacity="0.9"/>
+      <path d="M36 30 Q44 22 52 22" stroke="rgba(245,240,232,0.2)" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+      <ellipse cx="20" cy="52" rx="9" ry="8" fill="#c8352a"/>
+      <line x1="16" y1="46" x2="11" y2="34" stroke="#c8352a" stroke-width="2.2" stroke-linecap="round"/>
+      <line x1="23" y1="44" x2="27" y2="33" stroke="#c8352a" stroke-width="2.2" stroke-linecap="round"/>
+      <circle cx="11" cy="33" r="3" fill="#f5f0e8"/>
+      <circle cx="27" cy="32" r="3" fill="#f5f0e8"/>
+      <circle cx="11" cy="33" r="1.5" fill="#c8352a"/>
+      <circle cx="27" cy="32" r="1.5" fill="#c8352a"/>
+      <circle cx="16" cy="52" r="2.5" fill="#f5f0e8"/>
+      <circle cx="16" cy="52" r="1.2" fill="#0a0a0a"/>
+      <path d="M18 58 Q22 62 26 58" stroke="#f5f0e8" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+      <ellipse cx="36" cy="64" rx="26" ry="5" fill="#9e2920" opacity="0.45"/>
+    </g>
+  </defs>
+</svg>
+
+<!-- ============================================
+     NAV
+     ============================================ -->
+<nav>
+  <a href="#home" class="nav-brand">
+    <svg class="nav-snail" viewBox="0 0 80 80"><use href="#snail-icon"/></svg>
+    <span class="nav-logo">FIAGO</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#services">Catalog</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- ============================================
+     HERO
+     ============================================ -->
+<section id="home">
+  <div class="hero-left">
+    <p class="hero-tag">Fiago Clothing — Johannesburg</p>
+    <h1 class="hero-title">WEAR<br>YOUR<br><span class="accent">PASSION.</span></h1>
+    <p class="hero-slogan">— The Fiago Way</p>
+    <div class="hero-actions">
+      <a href="#services" class="btn btn-primary">Shop Catalog</a>
+      <a href="#contact"  class="btn btn-outline">Order Now</a>
+    </div>
+  </div>
+
+  <div class="hero-right">
+    <div class="hero-right-inner">
+      <svg class="hero-snail-large" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <ellipse cx="100" cy="185" rx="62" ry="10" fill="#c8352a" opacity="0.1"/>
+        <ellipse cx="78"  cy="145" rx="44" ry="30" fill="#c8352a" opacity="0.85"/>
+        <circle cx="122" cy="118" r="50" fill="#c8352a"/>
+        <circle cx="122" cy="118" r="38" fill="#1e1e1e" opacity="0.7"/>
+        <circle cx="122" cy="118" r="27" fill="#c8352a" opacity="0.82"/>
+        <circle cx="122" cy="118" r="17" fill="#1e1e1e" opacity="0.65"/>
+        <circle cx="122" cy="118" r="8"  fill="#c8352a" opacity="0.9"/>
+        <circle cx="122" cy="118" r="3.5" fill="#f5f0e8"/>
+        <path d="M92 95 Q105 78 122 76" stroke="rgba(245,240,232,0.18)" stroke-width="3" fill="none" stroke-linecap="round"/>
+        <ellipse cx="38" cy="142" rx="26" ry="22" fill="#c8352a"/>
+        <line x1="30" y1="122" x2="16" y2="78" stroke="#c8352a" stroke-width="3.5" stroke-linecap="round"/>
+        <line x1="46" y1="120" x2="62" y2="76" stroke="#c8352a" stroke-width="3.5" stroke-linecap="round"/>
+        <circle cx="16" cy="74" r="7.5" fill="#f5f0e8"/>
+        <circle cx="62" cy="72" r="7.5" fill="#f5f0e8"/>
+        <circle cx="16" cy="74" r="3.5" fill="#c8352a"/>
+        <circle cx="62" cy="72" r="3.5" fill="#c8352a"/>
+        <circle cx="28" cy="141" r="5.5" fill="#f5f0e8"/>
+        <circle cx="28" cy="141" r="2.8" fill="#0a0a0a"/>
+        <path d="M32 152 Q40 160 48 152" stroke="#f5f0e8" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+        <ellipse cx="78" cy="168" rx="52" ry="8" fill="#9e2920" opacity="0.5"/>
+      </svg>
+      <div class="hero-brand-word">FIAGO</div>
+      <div class="hero-slogan-small">Wear Your Passion</div>
+    </div>
+    <div class="hero-bg-text">FG</div>
+  </div>
+</section>
+
+<!-- ============================================
+     MARQUEE
+     ============================================ -->
+<div class="marquee-wrap">
+  <div class="marquee-inner">
+    <span class="marquee-item">Wear Your Passion</span> <span class="marquee-dot"> ✦ </span>
+    <span class="marquee-item">Fiago Clothing</span>    <span class="marquee-dot"> ✦ </span>
+    <span class="marquee-item">Bold by Design</span>    <span class="marquee-dot"> ✦ </span>
+    <span class="marquee-item">Made in JHB</span>       <span class="marquee-dot"> ✦ </span>
+    <span class="marquee-item">New Season Drops</span>  <span class="marquee-dot"> ✦ </span>
+    <span class="marquee-item">Wear Your Passion</span> <span class="marquee-dot"> ✦ </span>
+    <span class="marquee-item">Fiago Clothing</span>    <span class="marquee-dot"> ✦ </span>
+    <span class="marquee-item">Bold by Design</span>    <span class="marquee-dot"> ✦ </span>
+    <span class="marquee-item">Made in JHB</span>       <span class="marquee-dot"> ✦ </span>
+    <span class="marquee-item">New Season Drops</span>  <span class="marquee-dot"> ✦ </span>
+  </div>
+</div>
+
+<!-- ============================================
+     ABOUT
+     ============================================ -->
+<section id="about">
+  <div>
+    <p class="section-label">Our Story</p>
+    <h2 class="section-title">PASSION<br>MADE<br>WEARABLE</h2>
+    <p class="about-text">Fiago Clothing was built on one belief: what you wear should say something about who you are and what you love. Every piece we make carries that belief in every stitch, cut, and colour.</p>
+    <p class="about-text">From the streets of Johannesburg to your wardrobe — we create clothing that moves with you, speaks for you, and refuses to fade into the background.</p>
+    <a href="#services" class="btn btn-outline" style="margin-top:1.5rem;">Browse Catalog</a>
+    <div class="about-numbers">
+      <div class="about-num"><div class="about-num-val">8</div><div class="about-num-label">Product Lines</div></div>
+      <div class="about-num"><div class="about-num-val">JHB</div><div class="about-num-label">Based &amp; Proud</div></div>
+      <div class="about-num"><div class="about-num-val">100%</div><div class="about-num-label">Original Designs</div></div>
+      <div class="about-num"><div class="about-num-val">∞</div><div class="about-num-label">Passion in Every Piece</div></div>
+    </div>
+  </div>
+  <div class="about-logo-block">
+    <svg class="about-snail" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <ellipse cx="100" cy="185" rx="60" ry="9"  fill="#c8352a" opacity="0.1"/>
+      <ellipse cx="78"  cy="145" rx="44" ry="30" fill="#c8352a" opacity="0.85"/>
+      <circle cx="122" cy="118" r="50" fill="#c8352a"/>
+      <circle cx="122" cy="118" r="38" fill="#1e1e1e" opacity="0.7"/>
+      <circle cx="122" cy="118" r="27" fill="#c8352a" opacity="0.82"/>
+      <circle cx="122" cy="118" r="17" fill="#1e1e1e" opacity="0.65"/>
+      <circle cx="122" cy="118" r="8"  fill="#c8352a" opacity="0.9"/>
+      <circle cx="122" cy="118" r="3.5" fill="#f5f0e8"/>
+      <path d="M92 95 Q105 78 122 76" stroke="rgba(245,240,232,0.15)" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <ellipse cx="38" cy="142" rx="26" ry="22" fill="#c8352a"/>
+      <line x1="30" y1="122" x2="16" y2="78" stroke="#c8352a" stroke-width="3.5" stroke-linecap="round"/>
+      <line x1="46" y1="120" x2="62" y2="76" stroke="#c8352a" stroke-width="3.5" stroke-linecap="round"/>
+      <circle cx="16" cy="74" r="7.5" fill="#f5f0e8"/>
+      <circle cx="62" cy="72" r="7.5" fill="#f5f0e8"/>
+      <circle cx="16" cy="74" r="3.5" fill="#c8352a"/>
+      <circle cx="62" cy="72" r="3.5" fill="#c8352a"/>
+      <circle cx="28" cy="141" r="5.5" fill="#f5f0e8"/>
+      <circle cx="28" cy="141" r="2.8" fill="#0a0a0a"/>
+      <path d="M32 152 Q40 160 48 152" stroke="#f5f0e8" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+      <ellipse cx="78" cy="168" rx="52" ry="8" fill="#9e2920" opacity="0.5"/>
+    </svg>
+    <div class="about-brand-name">FIAGO</div>
+    <div class="about-brand-slogan">Wear Your Passion</div>
+  </div>
+</section>
+
+<!-- ============================================
+     MANIFESTO
+     ============================================ -->
+<div class="manifesto">
+  <svg class="manifesto-snail" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <ellipse cx="46" cy="50" rx="22" ry="16" fill="rgba(255,255,255,0.6)"/>
+    <circle  cx="50" cy="44" r="13" fill="rgba(255,255,255,0.8)"/>
+    <circle  cx="50" cy="44" r="8"  fill="rgba(200,53,42,0.4)"/>
+    <circle  cx="50" cy="44" r="4"  fill="rgba(255,255,255,0.85)"/>
+    <circle  cx="50" cy="44" r="1.8" fill="rgba(200,53,42,0.5)"/>
+    <ellipse cx="30" cy="53" rx="13" ry="9" fill="rgba(255,255,255,0.7)"/>
+    <ellipse cx="17" cy="51" rx="8"  ry="7" fill="rgba(255,255,255,0.75)"/>
+    <line x1="14" y1="45" x2="10" y2="34" stroke="rgba(255,255,255,0.7)" stroke-width="2" stroke-linecap="round"/>
+    <line x1="20" y1="44" x2="24" y2="33" stroke="rgba(255,255,255,0.7)" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="10" cy="33" r="2.5" fill="rgba(255,255,255,0.9)"/>
+    <circle cx="24" cy="32" r="2.5" fill="rgba(255,255,255,0.9)"/>
+  </svg>
+  <p class="manifesto-quote">"Wear Your Passion — Every Day, Every Piece."</p>
+  <p class="manifesto-attr">— Fiago Clothing, Johannesburg</p>
+</div>
+
+<!-- ============================================
+     CATALOG
+     ============================================ -->
+<section id="services">
+  <div class="catalog-header">
+    <div>
+      <p class="section-label">What We Offer</p>
+      <h2 class="section-title">OUR<br>CATALOG</h2>
+    </div>
+    <a href="https://wa.me/27817660010?text=Hi%20Fiago!%20I%27d%20like%20to%20browse%20your%20catalog%20%F0%9F%90%8C" target="_blank" class="btn btn-primary">Order via WhatsApp</a>
+  </div>
+  <div class="catalog-grid">
+
+    <div class="cat-card">
+      <div>
+        <div class="cat-card-icon">💃</div>
+        <div class="cat-card-tag">Ladies Wear</div>
+        <div class="cat-card-name">ROUGH DANCE SKIRT</div>
+      </div>
+      <div class="cat-card-bottom">
+        <div class="cat-card-price">R200</div>
+        <a href="https://wa.me/27817660010?text=Hi%20Fiago!%20I%27m%20interested%20in%20the%20Rough%20Dance%20Skirt%20(R200)%20%F0%9F%90%8C" target="_blank" class="cat-card-order">Order →</a>
+      </div>
+    </div>
+
+    <div class="cat-card featured">
+      <div class="featured-badge">Set Deal</div>
+      <div>
+        <div class="cat-card-icon">🧥</div>
+        <div class="cat-card-tag">Ladies Set</div>
+        <div class="cat-card-name">GIRL SET</div>
+        <div class="cat-card-sub">Zipper Hoodie &amp; Skirt</div>
+      </div>
+      <div class="cat-card-bottom">
+        <div class="cat-card-price">R400</div>
+        <a href="https://wa.me/27817660010?text=Hi%20Fiago!%20I%27m%20interested%20in%20the%20Girl%20Set%20(R400)%20%F0%9F%90%8C" target="_blank" class="cat-card-order">Order →</a>
+      </div>
+    </div>
+
+    <div class="cat-card featured">
+      <div class="featured-badge">Popular</div>
+      <div>
+        <div class="cat-card-icon">🏃</div>
+        <div class="cat-card-tag">Activewear</div>
+        <div class="cat-card-name">AMBITION TRACKSUIT</div>
+      </div>
+      <div class="cat-card-bottom">
+        <div class="cat-card-price">R600</div>
+        <a href="https://wa.me/27817660010?text=Hi%20Fiago!%20I%27m%20interested%20in%20the%20Ambition%20Tracksuit%20(R600)%20%F0%9F%90%8C" target="_blank" class="cat-card-order">Order →</a>
+      </div>
+    </div>
+
+    <div class="cat-card">
+      <div>
+        <div class="cat-card-icon">👧</div>
+        <div class="cat-card-tag">Kids Wear</div>
+        <div class="cat-card-name">MAGUDZUMELA SET</div>
+        <div class="cat-card-sub">For Kids</div>
+      </div>
+      <div class="cat-card-bottom">
+        <div class="cat-card-price">R450</div>
+        <a href="https://wa.me/27817660010?text=Hi%20Fiago!%20I%27m%20interested%20in%20the%20Magudzumela%20Kids%20Set%20(R450)%20%F0%9F%90%8C" target="_blank" class="cat-card-order">Order →</a>
+      </div>
+    </div>
+
+    <div class="cat-card featured">
+      <div class="featured-badge">Premium</div>
+      <div>
+        <div class="cat-card-icon">✨</div>
+        <div class="cat-card-tag">Signature</div>
+        <div class="cat-card-name">F-SET 2 PIECE</div>
+      </div>
+      <div class="cat-card-bottom">
+        <div class="cat-card-price">R750</div>
+        <a href="https://wa.me/27817660010?text=Hi%20Fiago!%20I%27m%20interested%20in%20the%20F-Set%202%20Piece%20(R750)%20%F0%9F%90%8C" target="_blank" class="cat-card-order">Order →</a>
+      </div>
+    </div>
+
+    <div class="cat-card">
+      <div>
+        <div class="cat-card-icon">🧢</div>
+        <div class="cat-card-tag">Accessories</div>
+        <div class="cat-card-name">PANEL CAPS</div>
+      </div>
+      <div class="cat-card-bottom">
+        <div class="cat-card-price">R100</div>
+        <a href="https://wa.me/27817660010?text=Hi%20Fiago!%20I%27m%20interested%20in%20the%20Panel%20Caps%20(R100)%20%F0%9F%90%8C" target="_blank" class="cat-card-order">Order →</a>
+      </div>
+    </div>
+
+    <div class="cat-card">
+      <div>
+        <div class="cat-card-icon">👕</div>
+        <div class="cat-card-tag">Streetwear</div>
+        <div class="cat-card-name">HOODIES</div>
+      </div>
+      <div class="cat-card-bottom">
+        <div class="cat-card-price">R300</div>
+        <a href="https://wa.me/27817660010?text=Hi%20Fiago!%20I%27m%20interested%20in%20the%20Hoodies%20(R300)%20%F0%9F%90%8C" target="_blank" class="cat-card-order">Order →</a>
+      </div>
+    </div>
+
+    <div class="cat-card">
+      <div>
+        <div class="cat-card-icon">👔</div>
+        <div class="cat-card-tag">Basics</div>
+        <div class="cat-card-name">T-SHIRTS</div>
+      </div>
+      <div class="cat-card-bottom">
+        <div class="cat-card-price">R180</div>
+        <a href="https://wa.me/27817660010?text=Hi%20Fiago!%20I%27m%20interested%20in%20the%20T-Shirts%20(R180)%20%F0%9F%90%8C" target="_blank" class="cat-card-order">Order →</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ============================================
+     CONTACT
+     ============================================ -->
+<section id="contact">
+  <div>
+    <p class="section-label">Reach Out</p>
+    <h2 class="section-title">LET'S<br>TALK.</h2>
+    <form onsubmit="handleSubmit(event)">
+      <div class="form-field">
+        <label>Your Name</label>
+        <input type="text" id="f-name" placeholder="e.g. Thabo Mokoena" required>
+      </div>
+      <div class="form-field">
+        <label>Phone / WhatsApp Number</label>
+        <input type="tel" id="f-phone" placeholder="e.g. 082 000 0000">
+      </div>
+      <div class="form-field">
+        <label>I'm Interested In</label>
+        <select id="f-item">
+          <option value="">Select an item</option>
+          <option>Rough Dance Skirt — R200</option>
+          <option>Girl Set (Hoodie &amp; Skirt) — R400</option>
+          <option>Ambition Tracksuit — R600</option>
+          <option>Magudzumela Set (Kids) — R450</option>
+          <option>F-Set 2 Piece — R750</option>
+          <option>Panel Caps — R100</option>
+          <option>Hoodies — R300</option>
+          <option>T-Shirts — R180</option>
+          <option>Multiple Items</option>
+        </select>
+      </div>
+      <div class="form-field">
+        <label>Message (Size, Colour, Quantity…)</label>
+        <textarea id="f-msg" rows="3" placeholder="Tell us what you need…"></textarea>
+      </div>
+      <button type="submit" id="submit-btn" class="btn btn-primary" style="margin-top:2.5rem;">Send via WhatsApp</button>
+    </form>
+  </div>
+
+  <div>
+    <div class="contact-block">
+      <p class="contact-block-label">WhatsApp Us</p>
+      <p class="contact-block-val">
+        <a href="https://wa.me/27817660010" target="_blank">081 766 0010</a><br>
+        <a href="https://wa.me/27740570952" target="_blank">074 057 0952</a>
+      </p>
+    </div>
+    <div class="contact-block">
+      <p class="contact-block-label">Based In</p>
+      <p class="contact-block-val">Johannesburg, South Africa</p>
+    </div>
+    <div class="contact-block">
+      <p class="contact-block-label">Follow Us</p>
+      <p class="contact-block-val" style="color:rgba(245,240,232,0.4); font-size:0.88rem;">Stay updated on new drops, lookbooks &amp; collabs</p>
+    </div>
+    <div class="socials">
+      <a href="https://instagram.com/fiago_clothing.25" target="_blank" class="social-pill">📸 @fiago_clothing.25</a>
+      <a href="https://tiktok.com/@fiago_clothing25"   target="_blank" class="social-pill">🎵 @fiago_clothing25</a>
+      <a href="https://wa.me/27817660010"              target="_blank" class="social-pill wa">💬 WhatsApp</a>
+    </div>
+    <div class="wa-box">
+      <p class="wa-box-label">Quick Order</p>
+      <p>Prefer to go straight to ordering? Tap below to open WhatsApp with Fiago directly.</p>
+      <a href="https://wa.me/27817660010?text=Hi%20Fiago!%20I%27d%20like%20to%20place%20an%20order.%20Wear%20your%20passion!%20%F0%9F%90%8C" target="_blank" class="btn btn-primary" style="display:block; text-align:center;">💬 Open WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================
+     FOOTER
+     ============================================ -->
+<footer>
+  <div class="footer-brand">
+    <svg class="footer-snail" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <ellipse cx="46" cy="50" rx="22" ry="16" stroke="rgba(245,240,232,0.18)" stroke-width="1.5"/>
+      <circle  cx="50" cy="44" r="12" fill="rgba(200,53,42,0.35)"/>
+      <circle  cx="50" cy="44" r="7"  fill="rgba(200,53,42,0.25)"/>
+      <circle  cx="50" cy="44" r="3"  fill="rgba(245,240,232,0.45)"/>
+      <ellipse cx="30" cy="52" rx="13" ry="9" fill="rgba(200,53,42,0.3)"/>
+      <ellipse cx="17" cy="51" rx="8"  ry="7" fill="rgba(200,53,42,0.35)"/>
+      <line x1="14" y1="45" x2="10" y2="34" stroke="rgba(245,240,232,0.2)" stroke-width="1.8" stroke-linecap="round"/>
+      <line x1="20" y1="44" x2="24" y2="33" stroke="rgba(245,240,232,0.2)" stroke-width="1.8" stroke-linecap="round"/>
+      <circle cx="10" cy="33" r="2" fill="rgba(245,240,232,0.35)"/>
+      <circle cx="24" cy="32" r="2" fill="rgba(245,240,232,0.35)"/>
+    </svg>
+    <span class="footer-logo">FIAGO</span>
+  </div>
+  <p class="footer-slogan">Wear Your Passion</p>
+  <p class="footer-copy">© 2026 Fiago Clothing. Johannesburg, ZA.</p>
+</footer>
+
+<!-- JavaScript — loaded at end of body for best performance -->
+<script src="script.js"></script>
+
+</body>
+</html>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
